@@ -8,7 +8,7 @@
  *
  * Chapter "The make command" / Chapitre "Commande make"
  *
- * Copyright (C) 1995-2016 Alain Lebret
+ * Copyright (C) 1995-2017 Alain Lebret
  */
 
 /**
