@@ -8,24 +8,20 @@
  *
  * Chapter "Compilation" / Chapitre "Compilation"
  *
- * Copyright (C) 1995-2017 Alain Lebret
- */
-
-
-/**
- * @author    Alain Lebret
- * @version   1.0
- * @date      1995-2017
+ * Copyright (C) 1995-2023 Alain Lebret
  */
 
 /**
  * @file ex02_include_more.c
+ * @brief A testing program to highlight the precompiling step, particularly the
+ * inclusion of header files. 
  *
- * A testing program to highlight the precompiling step, particularly the
- * inclusion of \em header files. Compile using command:
- * \code{.bash}
+ * Compile using command:
  * gcc -E -Wall -Wextra -ansi -pedantic ex02_include_more.c > ex02_include_more.i
- * \endcode
+ *
+ * @author Alain Lebret
+ * @date 1995-2023
+ * @version 1.0
  */
 
 #include <stdio.h>  /* for printf */

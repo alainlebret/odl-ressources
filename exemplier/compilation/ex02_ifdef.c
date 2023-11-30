@@ -8,20 +8,17 @@
  *
  * Chapter "Compilation" / Chapitre "Compilation"
  *
- * Copyright (C) 1995-2017 Alain Lebret
- */
-
-/**
- * @author    Alain Lebret
- * @version   1.0
- * @date      1995-2017
+ * Copyright (C) 1995-2023 Alain Lebret
  */
 
 /**
  * @file ex02_ifdef.c
- *
- * A Testing program to highlight the use of precompiler options. Compile without
+ * @brief A Testing program to highlight the use of precompiler options. Compile without
  * and with the gcc option "-DINCLUSION" to show or not the warning messages.
+ *
+ * @author Alain Lebret
+ * @date 1995-2023
+ * @version 1.0
  */
 
 #ifdef INCLUSION

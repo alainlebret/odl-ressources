@@ -8,20 +8,17 @@
  *
  * Chapter "Compilation" / Chapitre "Compilation"
  *
- * Copyright (C) 1995-2017 Alain Lebret
- */
-
-/**
- * @author    Alain Lebret
- * @version   1.0
- * @date      1995-2017
+ * Copyright (C) 1995-2023 Alain Lebret
  */
 
 /**
  * @file ex01_ansi_pedantic.c
+ * @brief A testing program to highlight the use of precompiler options: -ansi and
+ * -pedantic.
  *
- * A testing program to highlight the use of precompiler options: \c -ansi and
- * \c -pedantic.
+ * @author Alain Lebret
+ * @date 1995-2023
+ * @version 1.0
  */
 
 int main(int argc, char *argv[]) {
